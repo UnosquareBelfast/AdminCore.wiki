@@ -1,4 +1,3 @@
-# Getting Started
 ## Postgres
 * download and install postgres admin tool https://www.pgadmin.org/download/. 
 * configure user with username 'postgres' and password 'Pass.word1'. 
