@@ -33,6 +33,7 @@ After pushing the branch to the repo, create a Pull Request (PR) using Github's 
 Once the PR has been approved, squash and merge the PR to the `develop` branch.
 
 ## React App Caveats
+### Linting
 If you're contributing to either the web app or the native app, it's important to lint your code before raising a PR. You can read more about linting [here](https://eslint.org/docs/about/), but essentially it is used to catch possibly problematic code as well as ensuring all of our code adheres to the same styling standards.
 
 Linting the code is a very straightforward process. From the root directory of either app
