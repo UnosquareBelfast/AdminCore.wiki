@@ -65,6 +65,6 @@ git push -f
 Your repo should now be in a state where the `feat1` branch contains the one commit relating to `feat1`, and the `feat2` branch contains the two commits relating to `feat2`. In a real scenario this would allow us to create clean PRs that contain changes pertaining only to each individual feature and nothing else. 
 
 ### Summary
-The above was a very straightforward example scenario, and the commands used were used in their most basic form. Git is a very powerful tool that provides a variety of ways to solve the above problem - as well as more efficient and concise ways of utilising the above commands - but hopefully the above showed that, while it might be a powerful tool, it doesn't need to be an intimidating one.
+This was a very straightforward example scenario, and the commands used were used in their most basic form. Git is a very powerful tool that provides a variety of ways to solve a problem like this - as well as more efficient and concise ways of utilising the above commands - but hopefully this guide showed that, while it Git might be a powerful tool, it doesn't need to be an intimidating one.
 
 While you're here, check out my Soundcloud at https://soundcloud.com/bgribz
